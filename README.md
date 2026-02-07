@@ -8,6 +8,13 @@ Creates well-structured Jira tickets for features, bugs, and enhancements.
 Produces tickets with clear context for engineers without being prescriptive
 about implementation.
 
+## release-notes-writer
+
+Transforms commit logs, pull requests, or ticket lists into polished,
+user-facing release notes. Supports multiple formats (changelog, Slack
+announcement, email) and automatically categorizes changes into features,
+improvements, bug fixes, and breaking changes.
+
 ## Installation
 
 Copy the skill to your project:
