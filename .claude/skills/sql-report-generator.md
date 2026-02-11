@@ -1,6 +1,8 @@
 ---
 name: sql-reporting
-description: Generate accurate, read-only SQL queries from plain-English business questions using the project’s actual database schema. Use when a product manager or stakeholder wants quick usage, funnel, or KPI data without waiting on an analyst.
+description: "Generate accurate, read-only SQL queries from plain-English business questions using the project's actual database schema. Use when a product manager or stakeholder wants quick usage, funnel, or KPI data without waiting on an analyst. Examples of when to use this skill:\n\n<example>\nContext: User asks a business KPI or metrics question.\nuser: \"What's our customer lifetime value by acquisition channel?\"\nassistant: \"I'll use the sql-reporting skill to query the database and break down CLV by channel.\"\n<commentary>\nSince the user is asking a business metrics question that requires querying data, use the sql-reporting skill to generate and run the SQL.\n</commentary>\n</example>\n\n<example>\nContext: User asks about feature usage or adoption.\nuser: \"How many users used the new search feature last week?\"\nassistant: \"Let me use the sql-reporting skill to pull those usage numbers from the database.\"\n<commentary>\nSince the user wants to know about feature adoption over a time window, use the sql-reporting skill to query the events data.\n</commentary>\n</example>\n\n<example>\nContext: User asks a funnel or conversion question.\nuser: \"What's our signup-to-paid conversion rate this quarter?\"\nassistant: \"I'll use the sql-reporting skill to calculate that conversion funnel from the database.\"\n<commentary>\nSince the user is asking about conversion rates across a funnel, use the sql-reporting skill to build and run the funnel query.\n</commentary>\n</example>"
+model: opus
+color: purple
 ---
 
 # SQL Reporting for PMs

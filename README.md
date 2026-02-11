@@ -30,7 +30,7 @@ Copy the skills you need to your project:
 
     mkdir -p .claude/skills
     curl -o .claude/skills/jira-ticket-generator.md \
-      https://raw.githubusercontent.com/martymarkenson/claude-pm/main/skills/jira-ticket-generator.md
+      https://raw.githubusercontent.com/martymarkenson/claude-pm/main/.claude/skills/jira-ticket-generator.md
 
 Then copy the environment template and fill in your credentials:
 
